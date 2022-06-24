@@ -1,1 +1,1 @@
-Welcome to the Airport wiki! This game will talk you through the gameplay.
+Welcome to the Airport wiki! This wiki will talk you through the gameplay and structure of the story.
