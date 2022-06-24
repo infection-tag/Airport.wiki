@@ -1,0 +1,1 @@
+The default spawn point is San Diego International Airport (SAN). From there, our main character, Robert, finds out he is late for a flight to Indira Gandhi International Airpot (DEL), in New Dehli, India. From there, his adventure begins.
